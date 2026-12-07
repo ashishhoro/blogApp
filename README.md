@@ -35,6 +35,8 @@ npm install
 
 ### Environment Variables 
 
+Create a .env file in the project root:
+
 ```bash
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
@@ -47,6 +49,8 @@ PORT=3000
 npm start
 ```
 
+Open https://localhost:3000/ in your browser 
+
 ### Project Structure 
 
 ```bash
@@ -58,3 +62,7 @@ blogApp/
 ├── app.js        # Entry point
 └── package.json   
 ```
+
+### License
+
+MIT License
