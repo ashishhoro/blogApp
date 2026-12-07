@@ -31,7 +31,7 @@ A full-stack blog application built with **Node.js** and **Express**.
 git clone https://github.com/ashishhoro/blogApp.git
 cd blogApp
 npm install   
-```bash
+```
 
 ### Environment Variables 
 
