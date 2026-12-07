@@ -49,6 +49,7 @@ npm start
 
 ### Project Structure 
 
+```bash
 blogApp/
 ├── models/       # Mongoose models
 ├── routes/       # Express route handlers
@@ -56,3 +57,4 @@ blogApp/
 ├── public/       # Static assets (CSS, JS)
 ├── app.js        # Entry point
 └── package.json   
+```
